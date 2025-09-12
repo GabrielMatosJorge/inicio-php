@@ -19,8 +19,21 @@ $anoNascimento = 2005;
 $idade = 2025 - $anoNascimento;
 echo "<br>Idade: " . $idade;
 
-echo "<p> Meu nome é $nome, nasci em $anoNascimento e tenho $idade anos. </p>"
+echo "<p> Meu nome é $nome, nasci em $anoNascimento e tenho $idade anos. </p>";
+ echo gettype($idade);
 
+ echo "<br>";
 // o PHP permite injetar variaveis 
+
+var_dump($idade);
+echo"<br>";
+var_dump(is_float($idade)); // False
+var_dump(is_int($idade)); // true
+var_dump(is_string($idade)); // False
+
+$numeroComoTexto = "1234";
+$numeroConvertido = (float)$numeroComoTexto;
+
+echo $numeroConvertido;
 ?>
 <!-- Aqui vai Código HTML-->
